@@ -1,0 +1,14 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    { "label": "Ассемблер + сверка с ручным кодом", "type": "shell", "command": "python run.py asm",
+      "presentation": { "reveal": "always", "panel": "dedicated", "clear": true } },
+    { "label": "Автотест (все комбинации)", "type": "shell", "command": "python run.py test",
+      "group": { "kind": "build", "isDefault": true },
+      "presentation": { "reveal": "always", "panel": "dedicated", "clear": true } },
+    { "label": "ИГРАТЬ (интерактив)", "type": "shell", "command": "python run.py play",
+      "presentation": { "reveal": "always", "panel": "dedicated", "focus": true, "clear": true } },
+    { "label": "Временные диаграммы (GTKWave)", "type": "shell", "command": "python run.py wave",
+      "presentation": { "reveal": "silent" } }
+  ]
+}
