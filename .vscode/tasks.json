@@ -1,0 +1,10 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    { "label": "Тест НОК (вариант 8)", "type": "shell", "command": "python run.py test",
+      "group": { "kind": "build", "isDefault": true },
+      "presentation": { "reveal": "always", "panel": "dedicated", "clear": true } },
+    { "label": "Временные диаграммы (GTKWave)", "type": "shell", "command": "python run.py wave",
+      "presentation": { "reveal": "silent" } }
+  ]
+}
